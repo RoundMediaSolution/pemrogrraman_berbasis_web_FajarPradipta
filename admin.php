@@ -16,6 +16,7 @@ $usernameLogin = $_SESSION['username'] ?? 'admin';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Journal | Admin</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
     <style>
@@ -27,6 +28,9 @@ $usernameLogin = $_SESSION['username'] ?? 'admin';
         .navbar-custom {
             background-color: #e0f2fe;
             border-bottom: 1px solid #bae6fd;
+        }
+        #content {
+            min-height: 460px;
         }
     </style>
 </head>
@@ -65,7 +69,7 @@ $usernameLogin = $_SESSION['username'] ?? 'admin';
         </div>
     </nav>
 
-    <main class="container pb-5">
+    <main id="content" class="container pb-5">
         <?php
         if ($page === 'article') {
             include "article.php";
